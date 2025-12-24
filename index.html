@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Badminton Party</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<div class="sidebar">
+    <div class="logo-container">
+        <div class="logo-icon">🏸</div>
+        <h3>Badminton Party</h3>
+    </div>
+
+    <div class="nav-group-title">Pages</div>
+    <ul class="nav-links">
+        <li class="nav-item" data-target="home-page">
+            <span>🏠</span> Home
+        </li>
+        <li class="nav-item" data-target="profile-page">
+            <span>👤</span> Profile
+        </li>
+        <li class="nav-item" data-target="chat-page">
+            <span>💬</span> Chat
+        </li>
+        <li class="nav-item active" data-target="party-list-page">
+            <span>📋</span> Party Lists
+        </li>
+        <li class="nav-item" data-target="my-party-page">
+            <span>🎉</span> My Party
+        </li>
+    </ul>
+</div>
+
+<div class="main-content">
+    <!-- Party List Page -->
+    <div id="party-list-page" class="page-container active">
+        <div class="page-header">
+            <h1 class="page-title">Badminton Game Making</h1>
+            <button class="btn btn-outline">↻ Reload</button>
+        </div>
+
+        <div class="card">
+            <button class="btn btn-primary">+ Create New Game</button>
+        </div>
+
+        <!-- Dashboard Content Placeholder -->
+        <div class="card">
+            <div class="card-header">
+                <h3>Games List</h3>
+                <div class="card-controls">
+                    <button class="icon-btn">−</button>
+                </div>
+            </div>
+
+            <div class="table-responsive">
+                <table class="games-table">
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Players</th>
+                            <th>Status</th>
+                            <th>Shuttle</th>
+                            <th>Action</th>
+                            <th>Score</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <!-- Item 20 -->
+                        <tr>
+                            <td>20</td>
+                            <td>
+                                <div class="player-stack">
+                                    <img src="https://ui-avatars.com/api/?name=User+1&background=random" class="avatar"
+                                        alt="User 1">
+                                    <img src="https://ui-avatars.com/api/?name=User+2&background=random" class="avatar"
+                                        alt="User 2">
+                                    <img src="https://ui-avatars.com/api/?name=User+3&background=random" class="avatar"
+                                        alt="User 3">
+                                </div>
+                            </td>
+                            <td><span class="badge badge-purple">listing</span></td>
+                            <td>
+                                <div class="counter-control">
+                                    <button class="count-btn">-</button>
+                                    <span>0</span>
+                                    <button class="count-btn">+</button>
+                                </div>
+                            </td>
+                            <td>
+                                <button class="btn btn-xs btn-success">Start</button>
+                                <button class="btn btn-xs btn-danger">Delete</button>
+                            </td>
+                            <td></td>
+                        </tr>
+
+                        <!-- Item 19 -->
+                        <tr>
+                            <td>19</td>
+                            <td>
+                                <div class="player-stack">
+                                    <img src="https://ui-avatars.com/api/?name=User+4&background=random" class="avatar"
+                                        alt="User 4">
+                                    <img src="https://ui-avatars.com/api/?name=User+5&background=random" class="avatar"
+                                        alt="User 5">
+                                </div>
+                            </td>
+                            <td><span class="badge badge-blue">finished</span></td>
+                            <td>
+                                <div class="counter-control">
+                                    <button class="count-btn">-</button>
+                                    <span>2</span>
+                                    <button class="count-btn">+</button>
+                                </div>
+                            </td>
+                            <td>เล่น 12 วินาที</td>
+                            <td>รอผู้เล่นลงผล</td>
+                        </tr>
+
+                        <!-- Item 17 (Finished with Score) -->
+                        <tr class="highlight-row">
+                            <td>17</td>
+                            <td>
+                                <div class="player-stack">
+                                    <img src="https://ui-avatars.com/api/?name=User+6&background=random" class="avatar">
+                                    <img src="https://ui-avatars.com/api/?name=User+7&background=random" class="avatar">
+                                    <img src="https://ui-avatars.com/api/?name=User+8&background=random" class="avatar">
+                                    <img src="https://ui-avatars.com/api/?name=User+9&background=random" class="avatar">
+                                </div>
+                            </td>
+                            <td><span class="badge badge-blue">finished</span></td>
+                            <td>
+                                <div class="counter-control">
+                                    <button class="count-btn">-</button>
+                                    <span>1</span>
+                                    <button class="count-btn">+</button>
+                                </div>
+                            </td>
+                            <td>เล่น 18 วินาที</td>
+                            <td>
+                                <div class="score-display">
+                                    <span class="badge badge-info">ลงผล</span>
+                                    <div class="score-detail">
+                                        <strong>2 set</strong><br>
+                                        21 : 14<br>
+                                        21 : 11
+                                    </div>
+                                </div>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <!-- Game Board Page (Hidden by default, toggled via script) -->
+    <div id="game-board-page" class="page-container">
+        <div class="page-header">
+            <div style="display: flex; align-items: center; gap: 10px;">
+                <img src="https://ui-avatars.com/api/?name=User&background=random" class="avatar"
+                    style="width: 30px; height: 30px;">
+                <h1 class="page-title">Game Making</h1>
+            </div>
+            <button class="icon-btn" onclick="toggleGameBoard(false)">✕</button>
+        </div>
+
+        <div class="card" style="background: white; height: 100%;">
+            <div class="board-container">
+                <!-- Game Column -->
+                <div class="board-column col-game">
+                    <div class="column-header">
+                        <span>Game</span>
+                        <div>
+                            <span>ขนไก่ 0 ⌄</span>
+                            <button class="btn btn-xs btn-primary">▶</button>
+                            <button class="btn btn-xs" style="background:orange; color:white">≡</button>
+                            <button class="btn btn-xs btn-danger">⟳</button>
+                        </div>
+                    </div>
+                    <div class="court-box"></div>
+                </div>
+
+                <!-- Ready Column -->
+                <div class="board-column col-ready">
+                    <div class="column-header">
+                        <span>Ready</span>
+                    </div>
+                    <div style="display: flex; flex-wrap: wrap; gap: 10px;">
+                        <!-- Player Card -->
+                        <div class="board-item wide">
+                            <span class="level-badge">LV: 15</span>
+                            <div class="add-btn-circle">+</div>
+                            <img src="https://ui-avatars.com/api/?name=Pam&background=random"
+                                class="player-avatar-large">
+                            <div class="player-info-mini">
+                                <div class="player-name">แพมแพม</div>
+                                <div class="player-stats">384042 นาที 4 เกม</div>
+                            </div>
+                        </div>
+                        <div class="board-item wide">
+                            <span class="level-badge">LV: 23</span>
+                            <div class="add-btn-circle">+</div>
+                            <img src="https://ui-avatars.com/api/?name=Moss&background=random"
+                                class="player-avatar-large">
+                            <div class="player-info-mini">
+                                <div class="player-name">มอส</div>
+                                <div class="player-stats">489225 นาที 4 เกม</div>
+                            </div>
+                        </div>
+                        <div class="board-item wide">
+                            <span class="level-badge">LV: 22</span>
+                            <div class="add-btn-circle">+</div>
+                            <img src="https://ui-avatars.com/api/?name=Por&background=random"
+                                class="player-avatar-large">
+                            <div class="player-info-mini">
+                                <div class="player-name">ปป</div>
+                                <div class="player-stats">471756 นาที 4 เกม</div>
+                            </div>
+                        </div>
+                        <div class="board-item wide">
+                            <span class="level-badge">LV: 15</span>
+                            <div class="add-btn-circle">+</div>
+                            <img src="https://ui-avatars.com/api/?name=Man&background=random"
+                                class="player-avatar-large">
+                            <div class="player-info-mini">
+                                <div class="player-name">แมน</div>
+                                <div class="player-stats">384041 นาที 4 เกม</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Playing Column -->
+                <div class="board-column col-playing">
+                    <div class="column-header">Playing</div>
+                </div>
+
+                <!-- Listing Column -->
+                <div class="board-column col-listing">
+                    <div class="column-header">Listing</div>
+                </div>
+
+                <!-- Break Column -->
+                <div class="board-column col-break">
+                    <div class="column-header">Break</div>
+                </div>
+
+                <!-- Finish Column -->
+                <div class="board-column col-finish">
+                    <div class="column-header">Finish</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Home Page Placeholder -->
+    <div id="home-page" class="page-container">
+        <h1>Home</h1>
+    </div>
+</div>
+
+<!-- Scoring Modal -->
+<div id="scoring-modal" class="modal-overlay">
+    <div class="modal-content">
+        <div class="modal-header">
+            <div class="modal-title">บันทึกผลการแข่งขัน</div>
+            <button class="close-btn" onclick="toggleModal(false)">×</button>
+        </div>
+
+        <div class="modal-body">
+            <div class="set-label">SET #1</div>
+
+            <div class="match-box">
+                <!-- Team 1 -->
+                <div class="team-score-box team-a">
+                    <div class="team-name">Team 1</div>
+                    <div class="score-avatars">
+                        <img src="https://ui-avatars.com/api/?name=Art&background=random" class="avatar">
+                        <img src="https://ui-avatars.com/api/?name=Pla&background=random" class="avatar">
+                    </div>
+                    <input type="number" class="score-input-large" value="14">
+                    <div class="score-slider-container">
+                        <span style="color:red; font-size:1.5rem">⊖</span>
+                        <input type="range" class="score-slider" min="0" max="30" value="14">
+                        <span style="color:green; font-size:1.5rem">⊕</span>
+                    </div>
+                </div>
+
+                <!-- Team 2 -->
+                <div class="team-score-box team-b">
+                    <div class="winner-crown">👑</div>
+                    <div class="team-name">Team 2</div>
+                    <div class="score-avatars">
+                        <img src="https://ui-avatars.com/api/?name=Wit&background=random" class="avatar">
+                        <img src="https://ui-avatars.com/api/?name=Toy&background=random" class="avatar">
+                    </div>
+                    <input type="number" class="score-input-large" value="21">
+                    <div class="score-slider-container">
+                        <span style="color:red; font-size:1.5rem">⊖</span>
+                        <input type="range" class="score-slider" min="0" max="30" value="21">
+                        <span style="color:green; font-size:1.5rem">⊕</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="set-label">SET #2</div>
+            <div class="match-box">
+                <!-- Team 1 -->
+                <div class="team-score-box team-a">
+                    <div class="team-name">Team 1</div>
+                    <div class="score-avatars">
+                        <img src="https://ui-avatars.com/api/?name=Art&background=random" class="avatar">
+                        <img src="https://ui-avatars.com/api/?name=Pla&background=random" class="avatar">
+                    </div>
+                    <input type="number" class="score-input-large" value="18">
+                    <div class="score-slider-container">
+                        <span style="color:red; font-size:1.5rem">⊖</span>
+                        <input type="range" class="score-slider" min="0" max="30" value="18">
+                        <span style="color:green; font-size:1.5rem">⊕</span>
+                    </div>
+                </div>
+
+                <!-- Team 2 -->
+                <div class="team-score-box team-b">
+                    <div class="winner-crown">👑</div>
+                    <div class="team-name">Team 2</div>
+                    <div class="score-avatars">
+                        <img src="https://ui-avatars.com/api/?name=Wit&background=random" class="avatar">
+                        <img src="https://ui-avatars.com/api/?name=Toy&background=random" class="avatar">
+                    </div>
+                    <input type="number" class="score-input-large" value="21">
+                    <div class="score-slider-container">
+                        <span style="color:red; font-size:1.5rem">⊖</span>
+                        <input type="range" class="score-slider" min="0" max="30" value="21">
+                        <span style="color:green; font-size:1.5rem">⊕</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="modal-footer">
+                <div class="btn-group">
+                    <button class="btn btn-outline" style="border-radius:20px;">เพิ่ม Set 3</button>
+                    <button class="btn btn-outline" style="border-radius:20px; color:red; border-color:red;">ลบ
+                        Set</button>
+                </div>
+                <div class="btn-group">
+                    <button class="btn btn-outline" onclick="toggleModal(false)">Cancel</button>
+                    <button class="btn btn-primary" onclick="toggleModal(false)">Save</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+
+</html>
