@@ -32,7 +32,7 @@
                     เข้าร่วมกับผู้เล่นนับหมื่น จัดการก๊วน นับคะแนน และไต่อันดับในแพลตฟอร์มแบดมินตันที่ล้ำสมัยที่สุด
                 </p>
                 <div class="cta-group">
-                    <button class="btn btn-primary btn-large" onclick="enterApp()">เริ่มต้นใช้งาน</button>
+                    <button class="btn btn-primary btn-large" onclick="enterApp()">เข้าร่วมปาร์ตี้</button>
                     <button class="btn btn-outline btn-large">ดูตัวอย่าง ▶</button>
                 </div>
 
@@ -52,30 +52,47 @@
                 </div>
             </div>
 
+            <div class="hero-bg-pattern"></div>
             <div class="hero-visual">
-                <div class="floating-card card-1">
-                    <div class="card-header">
-                        <span>ผลการแข่งขัน</span>
-                        <span class="badge badge-success">ชนะ</span>
-                    </div>
-                    <div class="player-stack" style="margin: 10px 0;">
-                        <img src="https://ui-avatars.com/api/?name=User+1&background=random" class="avatar">
-                        <img src="https://ui-avatars.com/api/?name=User+2&background=random" class="avatar">
-                    </div>
-                    <div class="score">21 - 19</div>
-                </div>
+                <div class="court-3d-wrapper">
+                    <div class="court-floor">
+                        <div class="court-lines">
+                            <!-- Vertical Lines -->
+                            <div class="court-line-v line-doubles-side-left"></div>
+                            <div class="court-line-v line-doubles-side-right"></div>
+                            <div class="court-line-v line-center"></div>
 
-                <div class="floating-card card-2">
-                    <div class="card-header">
-                        <span>คิวถัดไป</span>
-                        <span class="badge badge-blue">รอเล่น</span>
-                    </div>
-                    <div class="player-stack" style="justify-content: center; margin-top: 10px;">
-                        <img src="https://ui-avatars.com/api/?name=Me&background=random" class="avatar">
+                            <!-- Horizontal Lines -->
+                            <div class="court-line-h line-doubles-back-top"></div>
+                            <div class="court-line-h line-doubles-back-bottom"></div>
+                            <div class="court-line-h line-service-top"></div>
+                            <div class="court-line-h line-service-bottom"></div>
+                        </div>
+
+                        <!-- Net -->
+                        <div class="net-post left"></div>
+                        <div class="net-post right"></div>
+                        <div class="court-net-3d"></div>
+
+                        <!-- Players -->
+                        <div class="player-3d player-top">
+                            <div class="player-shadow"></div>
+                            <img src="https://ui-avatars.com/api/?name=Player+1&background=38bdf8&color=fff&rounded=true"
+                                class="player-avatar-3d">
+                        </div>
+                        <div class="player-3d player-bottom">
+                            <div class="player-shadow"></div>
+                            <img src="https://ui-avatars.com/api/?name=Player+2&background=f472b6&color=fff&rounded=true"
+                                class="player-avatar-3d">
+                        </div>
+
+                        <!-- Shuttlecock -->
+                        <div class="shuttle-3d">
+                            <div class="shuttle-head"></div>
+                            <div class="shuttle-skirt"></div>
+                        </div>
                     </div>
                 </div>
-
-                <div class="shuttle-decoration">🏸</div>
             </div>
         </header>
 
@@ -112,6 +129,199 @@
                     <h3>เลื่อนระดับ</h3>
                     <p>ชนะเกม เก็บแต้ม และไต่อันดับกระดานผู้นำ</p>
                 </div>
+            </div>
+        </section>
+
+        <!-- Courts Section -->
+        <section class="landing-section bg-darker">
+            <div class="section-title-row" style="justify-content: center; text-align: center; flex-direction: column;">
+                <h2 class="section-title">สนามแบด<span class="text-gradient">แนะนำ</span></h2>
+                <p class="hero-subtitle" style="margin-top: 10px;">จองสนามแบดมินตันคุณภาพสูงทั่วกรุงเทพฯ</p>
+            </div>
+
+            <div class="courts-grid">
+                <!-- Court 1 -->
+                <div class="court-card">
+                    <div class="court-image"
+                        style="background-image: url('https://loremflickr.com/800/600/badminton,court,indoor?random=1');">
+                        <span class="badge badge-success court-status">เปิดอยู่</span>
+                    </div>
+                    <div class="court-details">
+                        <div class="court-header-row">
+                            <h3 class="court-name">Winner Sports Club</h3>
+                            <span class="court-rating">★ 4.8</span>
+                        </div>
+                        <p class="court-location">📍 Bang Na, Bangkok</p>
+                        <div class="court-info-row">
+                            <span>🏸 12 สนาม</span>
+                            <span>💰 250฿/ชม.</span>
+                        </div>
+                        <div class="court-tags">
+                            <span class="tag">ที่จอดรถ</span>
+                            <span class="tag">แอร์</span>
+                        </div>
+                        <button class="btn btn-primary" style="width: 100%; margin-top: 15px;"
+                            onclick="enterApp()">จองเลย</button>
+                    </div>
+                </div>
+
+                <!-- Court 2 -->
+                <div class="court-card">
+                    <div class="court-image"
+                        style="background-image: url('https://loremflickr.com/800/600/badminton,stadium?random=2');">
+                        <span class="badge badge-warning court-status">ใกล้ปิด</span>
+                    </div>
+                    <div class="court-details">
+                        <div class="court-header-row">
+                            <h3 class="court-name">Smash Arena</h3>
+                            <span class="court-rating">★ 4.5</span>
+                        </div>
+                        <p class="court-location">📍 Rama 9, Bangkok</p>
+                        <div class="court-info-row">
+                            <span>🏸 8 สนาม</span>
+                            <span>💰 300฿/ชม.</span>
+                        </div>
+                        <div class="court-tags">
+                            <span class="tag">ห้องอาบน้ำ</span>
+                            <span class="tag">คาเฟ่</span>
+                        </div>
+                        <button class="btn btn-primary" style="width: 100%; margin-top: 15px;"
+                            onclick="enterApp()">จองเลย</button>
+                    </div>
+                </div>
+
+                <!-- Court 3 -->
+                <div class="court-card">
+                    <div class="court-image"
+                        style="background-image: url('https://loremflickr.com/800/600/badminton,hall?random=3');">
+                        <span class="badge badge-success court-status">เปิดอยู่</span>
+                    </div>
+                    <div class="court-details">
+                        <div class="court-header-row">
+                            <h3 class="court-name">Badminton Park</h3>
+                            <span class="court-rating">★ 4.2</span>
+                        </div>
+                        <p class="court-location">📍 Ladprao, Bangkok</p>
+                        <div class="court-info-row">
+                            <span>🏸 20 สนาม</span>
+                            <span>💰 180฿/ชม.</span>
+                        </div>
+                        <div class="court-tags">
+                            <span class="tag">เช่าอุปกรณ์</span>
+                        </div>
+                        <button class="btn btn-primary" style="width: 100%; margin-top: 15px;"
+                            onclick="enterApp()">จองเลย</button>
+                    </div>
+                </div>
+            </div>
+
+            <div style="text-align: center; margin-top: 40px;">
+                <button class="btn btn-outline btn-large" onclick="enterApp()">ดูสนามทั้งหมด</button>
+            </div>
+        </section>
+
+        <!-- Products Section -->
+        <section class="landing-section">
+            <div class="section-title-row" style="justify-content: center; text-align: center; flex-direction: column;">
+                <h2 class="section-title">อุปกรณ์<span class="text-gradient">ยอดนิยม</span></h2>
+                <p class="hero-subtitle" style="margin-top: 10px;">อุปกรณ์แบดมินตันคุณภาพระดับโปร</p>
+            </div>
+
+            <div class="shop-grid">
+                <!-- Product 1 -->
+                <div class="product-card">
+                    <div class="product-image"
+                        style="background-image: url('https://loremflickr.com/600/600/badminton,racket?random=4');">
+                        <span class="sale-badge" style="background: var(--danger); color: white;">HOT</span>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">Rackets</div>
+                        <div class="product-title">Yonex Astrox 99 Pro</div>
+                        <div class="product-rating">
+                            <div class="stars">★★★★★</div>
+                            <span style="color: var(--text-muted); font-size: 0.8rem;">(5.0)</span>
+                        </div>
+                        <div class="product-price-row">
+                            <div class="price">
+                                <span class="current"
+                                    style="color: var(--primary-color); font-weight: 700;">฿5,800</span>
+                            </div>
+                            <button class="btn btn-xs btn-outline" onclick="enterApp()">➕</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-card">
+                    <div class="product-image"
+                        style="background-image: url('https://loremflickr.com/600/600/badminton,shoes?random=5');">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">Shoes</div>
+                        <div class="product-title">Victor P9200</div>
+                        <div class="product-rating">
+                            <div class="stars">★★★★☆</div>
+                            <span style="color: var(--text-muted); font-size: 0.8rem;">(4.6)</span>
+                        </div>
+                        <div class="product-price-row">
+                            <div class="price">
+                                <span class="current"
+                                    style="color: var(--primary-color); font-weight: 700;">฿4,200</span>
+                            </div>
+                            <button class="btn btn-xs btn-outline" onclick="enterApp()">➕</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product-card">
+                    <div class="product-image"
+                        style="background-image: url('https://loremflickr.com/600/600/badminton,shuttlecock?random=6');">
+                        <span class="sale-badge" style="background: var(--success); color: white;">-15%</span>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">Shuttles</div>
+                        <div class="product-title">RSL No.1 Tourney</div>
+                        <div class="product-rating">
+                            <div class="stars">★★★★★</div>
+                            <span style="color: var(--text-muted); font-size: 0.8rem;">(4.9)</span>
+                        </div>
+                        <div class="product-price-row">
+                            <div class="price">
+                                <span class="current" style="color: var(--white); font-weight: 700;">฿850</span>
+                                <span class="original"
+                                    style="text-decoration: line-through; color: var(--text-muted); font-size: 0.8rem;">฿1,000</span>
+                            </div>
+                            <button class="btn btn-xs btn-outline" onclick="enterApp()">➕</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="product-card">
+                    <div class="product-image"
+                        style="background-image: url('https://loremflickr.com/600/600/sports,bag?random=7');">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">Bags</div>
+                        <div class="product-title">Li-Ning Square Bag</div>
+                        <div class="product-rating">
+                            <div class="stars">★★★★☆</div>
+                            <span style="color: var(--text-muted); font-size: 0.8rem;">(4.7)</span>
+                        </div>
+                        <div class="product-price-row">
+                            <div class="price">
+                                <span class="current"
+                                    style="color: var(--primary-color); font-weight: 700;">฿2,100</span>
+                            </div>
+                            <button class="btn btn-xs btn-outline" onclick="enterApp()">➕</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div style="text-align: center; margin-top: 40px;">
+                <button class="btn btn-outline btn-large" onclick="enterApp()">ดูสินค้าทั้งหมด</button>
             </div>
         </section>
 

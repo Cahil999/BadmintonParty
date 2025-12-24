@@ -2113,6 +2113,7 @@ button:active,
 }
 
 .landing-hero {
+    position: relative;
     flex: 1;
     display: flex;
     align-items: center;
@@ -2695,4 +2696,395 @@ button:active,
     background-size: 70%;
     background-position: center;
     background-repeat: no-repeat;
+}
+
+/* 3D Court Visual */
+.court-3d-wrapper {
+    perspective: 1200px;
+    width: 100%;
+    height: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    z-index: 10;
+}
+
+.court-floor {
+    width: 320px;
+    height: 580px;
+    background: rgba(15, 23, 42, 0.6);
+    border: 4px solid var(--primary-color);
+    position: relative;
+    transform: rotateX(55deg) rotateZ(-20deg) translateY(-50px);
+    transform-style: preserve-3d;
+    box-shadow:
+        0 20px 50px rgba(0, 0, 0, 0.5),
+        0 0 40px rgba(34, 211, 238, 0.15),
+        inset 0 0 60px rgba(15, 23, 42, 0.8);
+    transition: transform 0.5s ease;
+    /* backdrop-filter removed to fix 3D context flattening */
+}
+
+.court-floor:hover {
+    transform: rotateX(50deg) rotateZ(-15deg) translateY(-40px);
+}
+
+.court-lines {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.court-line-v {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    width: 2px;
+    background: rgba(255, 255, 255, 0.2);
+}
+
+.court-line-h {
+    position: absolute;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background: rgba(255, 255, 255, 0.2);
+}
+
+/* Service Lines */
+.line-center {
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.line-service-top {
+    top: 35%;
+    /* Short service line */
+}
+
+.line-service-bottom {
+    bottom: 35%;
+}
+
+/* Doubles Back Lines */
+.line-doubles-back-top {
+    top: 5%;
+}
+
+.line-doubles-back-bottom {
+    bottom: 5%;
+}
+
+/* Doubles Side Lines */
+.line-doubles-side-left {
+    left: 8%;
+}
+
+.line-doubles-side-right {
+    right: 8%;
+}
+
+/* Net */
+/* Net */
+/* Net */
+.court-net-3d {
+    position: absolute;
+    bottom: 50%;
+    /* Anchor at the center line */
+    left: -24px;
+    right: -24px;
+    height: 60px;
+    /* Net height */
+
+    /* Realistic Mesh Pattern - Enhanced Visibility */
+    background-image:
+        linear-gradient(rgba(255, 255, 255, 0.8) 2px, transparent 2px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.8) 2px, transparent 2px);
+    background-size: 8px 8px;
+    background-position: center;
+    border-top: 6px solid #ffffff;
+    border-bottom: 2px solid rgba(255, 255, 255, 0.5);
+
+    /* 3D Transform to stand up */
+    transform-origin: bottom center;
+    transform: rotateX(-90deg);
+    transform-style: preserve-3d;
+    backface-visibility: visible;
+
+    /* Glow for Night Mode */
+    box-shadow: 0 -2px 25px rgba(255, 255, 255, 0.5);
+    z-index: 50;
+}
+
+.net-post {
+    position: absolute;
+    bottom: 50%;
+    width: 6px;
+    height: 75px;
+    background: #94a3b8;
+    background: linear-gradient(to bottom, #f1f5f9, #64748b);
+    border-radius: 4px;
+    transform-origin: bottom center;
+    transform: rotateX(-90deg);
+    box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.5);
+    z-index: 51;
+}
+
+.net-post.left {
+    left: -24px;
+}
+
+.net-post.right {
+    right: -24px;
+}
+
+/* Shuttlecock (CSS Version support) */
+.shuttle-3d {
+    position: absolute;
+    top: 25%;
+    left: 65%;
+    width: 40px;
+    height: 40px;
+    transform-style: preserve-3d;
+    transform: translateZ(60px) rotateX(45deg) rotateY(45deg);
+    animation: floatShuttle 4s cubic-bezier(0.45, 0.05, 0.55, 0.95) infinite;
+    z-index: 20;
+}
+
+.shuttle-head {
+    width: 20px;
+    height: 20px;
+    background: radial-gradient(circle at 30% 30%, #f1f5f9, #cbd5e1);
+    border-radius: 50% 50% 40% 40%;
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+    z-index: 2;
+}
+
+.shuttle-skirt {
+    position: absolute;
+    bottom: 15px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 0;
+    height: 0;
+    border-left: 20px solid transparent;
+    border-right: 20px solid transparent;
+    border-top: 35px solid rgba(255, 255, 255, 0.9);
+    filter: drop-shadow(0 0 2px rgba(255, 255, 255, 0.5));
+}
+
+/* 3D PLAYERS */
+.player-3d {
+    position: absolute;
+    width: 60px;
+    height: 60px;
+    transform-style: preserve-3d;
+    z-index: 60;
+}
+
+.player-avatar-3d {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    border: 3px solid #fff;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+    /* Make avatar stand up */
+    transform-origin: bottom center;
+    transform: rotateX(-90deg);
+}
+
+.player-shadow {
+    position: absolute;
+    width: 40px;
+    height: 40px;
+    background: rgba(0, 0, 0, 0.4);
+    border-radius: 50%;
+    bottom: 0px;
+    left: 10px;
+    filter: blur(8px);
+    transform: rotateX(0deg);
+    /* Lay flat on floor */
+}
+
+.player-top {
+    top: 15%;
+    left: 70%;
+    animation: playerTopMove 4s ease-in-out infinite;
+}
+
+.player-bottom {
+    bottom: 15%;
+    left: 30%;
+    animation: playerBottomMove 4s ease-in-out infinite;
+}
+
+/* ANIMATIONS */
+@keyframes playerTopMove {
+
+    0%,
+    100% {
+        transform: translateZ(0) scale(1);
+    }
+
+    45% {
+        transform: translateZ(0) scale(1) translateX(-10px);
+    }
+
+    50% {
+        transform: translateZ(40px) scale(1.1);
+        /* JUMP */
+    }
+
+    55% {
+        transform: translateZ(0) scale(1) translateX(0);
+    }
+}
+
+@keyframes playerBottomMove {
+    0% {
+        transform: translateZ(30px) scale(1.1);
+        /* JUMP START */
+    }
+
+    5% {
+        transform: translateZ(0) scale(1);
+    }
+
+    50% {
+        transform: translateZ(0) scale(1);
+    }
+
+    90% {
+        transform: translateZ(10px) scale(1.05);
+        /* PREPARE */
+    }
+
+    100% {
+        transform: translateZ(30px) scale(1.1);
+        /* JUMP END LOOP */
+    }
+}
+
+/* Add feather texture via pseudo element */
+.shuttle-skirt::after {
+    content: '';
+    position: absolute;
+    top: -35px;
+    left: -20px;
+    width: 40px;
+    height: 35px;
+    background: repeating-linear-gradient(90deg,
+            transparent,
+            transparent 4px,
+            rgba(200, 200, 200, 0.2) 5px,
+            transparent 6px);
+}
+
+@keyframes floatShuttle {
+    0% {
+        /* Start at Bottom Player */
+        top: 75%;
+        left: 35%;
+        transform: translateZ(70px) rotateX(160deg) rotateY(0deg);
+    }
+
+    45% {
+        /* High Arc over Net */
+        top: 50%;
+        left: 50%;
+        transform: translateZ(180px) rotateX(90deg) rotateY(180deg);
+    }
+
+    50% {
+        /* Cross Net - Peak */
+        transform: translateZ(180px) rotateX(20deg) rotateY(180deg);
+    }
+
+    95% {
+        /* Reach Top Player */
+        top: 25%;
+        left: 75%;
+        transform: translateZ(70px) rotateX(-20deg) rotateY(360deg);
+    }
+
+    100% {
+        /* Loop back instantly for now or reverse? Let's make it a rally */
+        /* For simple loop, we just reset. For rally, we need more keyframes (0-50 forward, 50-100 back) */
+        /* Let's do 0-50 Forward, 50-100 Return */
+        top: 75%;
+        left: 35%;
+        transform: translateZ(70px) rotateX(160deg) rotateY(0deg);
+    }
+}
+
+/* Redefine for a full rally loop */
+@keyframes floatShuttle {
+    0% {
+        /* Player 2 Hits (Bottom) */
+        top: 80%;
+        left: 30%;
+        transform: translateZ(60px) rotateX(160deg);
+    }
+
+    25% {
+        /* Over Net -> Top */
+        transform: translateZ(180px) rotateX(100deg);
+    }
+
+    45% {
+        /* Reach Player 1 (Top) */
+        top: 20%;
+        left: 70%;
+        transform: translateZ(60px) rotateX(20deg);
+    }
+
+    50% {
+        /* Player 1 Hits (Top) */
+        top: 20%;
+        left: 70%;
+        transform: translateZ(60px) rotateX(20deg);
+    }
+
+    75% {
+        /* Over Net -> Bottom */
+        transform: translateZ(180px) rotateX(100deg);
+    }
+
+    95% {
+        /* Reach Player 2 (Bottom) */
+        top: 80%;
+        left: 30%;
+        transform: translateZ(60px) rotateX(160deg);
+    }
+
+    100% {
+        /* Loop */
+        top: 80%;
+        left: 30%;
+        transform: translateZ(60px) rotateX(160deg);
+    }
+}
+
+/* Hero bg decoration */
+.hero-bg-pattern {
+    position: absolute;
+    top: -20%;
+    left: -20%;
+    width: 140%;
+    height: 140%;
+    background-image:
+        linear-gradient(rgba(255, 255, 255, 0.02) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.02) 1px, transparent 1px);
+    background-size: 60px 60px;
+    transform: perspective(1000px) rotateX(60deg);
+    opacity: 0.2;
+    pointer-events: none;
+    z-index: 0;
 }
