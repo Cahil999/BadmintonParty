@@ -8,353 +8,1320 @@
     <link rel="stylesheet" href="styles.css">
 </head>
 
-<div class="sidebar">
-    <div class="logo-container">
-        <div class="logo-icon">🏸</div>
-        <h3>Badminton Party</h3>
-    </div>
+<body>
+    <!-- Landing Page (Visible by default) -->
+    <div id="landing-page" class="landing-container">
+        <nav class="landing-nav">
+            <div class="logo-container landing-logo">
+                <div class="logo-icon">🏸</div>
+                <h3>Badminton Party</h3>
+            </div>
+            <div class="nav-actions">
+                <a href="#" class="btn btn-outline btn-sm">ฟีเจอร์</a>
+                <a href="#" class="btn btn-outline btn-sm">สนามแบด</a>
+                <button class="btn btn-primary" id="login-btn" onclick="enterApp()">เข้าสู่ระบบ</button>
+            </div>
+        </nav>
 
-    <div class="nav-group-title">Pages</div>
-    <ul class="nav-links">
-        <li class="nav-item" data-target="home-page">
-            <span>🏠</span> Home
-        </li>
-        <li class="nav-item" data-target="profile-page">
-            <span>👤</span> Profile
-        </li>
-        <li class="nav-item" data-target="chat-page">
-            <span>💬</span> Chat
-        </li>
-        <li class="nav-item active" data-target="party-list-page">
-            <span>📋</span> Party Lists
-        </li>
-        <li class="nav-item" data-target="my-party-page">
-            <span>🎉</span> My Party
-        </li>
-    </ul>
-</div>
+        <header class="landing-hero">
+            <div class="hero-content">
+                <div class="badge badge-purple mb-4" style="display:inline-block; margin-bottom: 20px;">ฤดูกาลใหม่ 2025
+                </div>
+                <h1 class="hero-title">สุดยอดคอมมูนิตี้<br><span class="text-gradient">แบดมินตันสำหรับคุณ</span></h1>
+                <p class="hero-subtitle">
+                    เข้าร่วมกับผู้เล่นนับหมื่น จัดการก๊วน นับคะแนน และไต่อันดับในแพลตฟอร์มแบดมินตันที่ล้ำสมัยที่สุด
+                </p>
+                <div class="cta-group">
+                    <button class="btn btn-primary btn-large" onclick="enterApp()">เริ่มต้นใช้งาน</button>
+                    <button class="btn btn-outline btn-large">ดูตัวอย่าง ▶</button>
+                </div>
 
-<div class="main-content">
-    <!-- Party List Page -->
-    <div id="party-list-page" class="page-container active">
-        <div class="page-header">
-            <h1 class="page-title">Badminton Game Making</h1>
-            <button class="btn btn-outline">↻ Reload</button>
-        </div>
-
-        <div class="card">
-            <button class="btn btn-primary">+ Create New Game</button>
-        </div>
-
-        <!-- Dashboard Content Placeholder -->
-        <div class="card">
-            <div class="card-header">
-                <h3>Games List</h3>
-                <div class="card-controls">
-                    <button class="icon-btn">−</button>
+                <div class="stats-row">
+                    <div class="stat-item">
+                        <span class="stat-number">10k+</span>
+                        <span class="stat-label">ผู้เล่นที่ใช้งาน</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">500+</span>
+                        <span class="stat-label">สนามแบด</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">1M+</span>
+                        <span class="stat-label">แมตช์ที่บันทึก</span>
+                    </div>
                 </div>
             </div>
 
-            <div class="table-responsive">
-                <table class="games-table">
-                    <thead>
-                        <tr>
-                            <th>ID</th>
-                            <th>Players</th>
-                            <th>Status</th>
-                            <th>Shuttle</th>
-                            <th>Action</th>
-                            <th>Score</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <!-- Item 20 -->
-                        <tr>
-                            <td>20</td>
-                            <td>
-                                <div class="player-stack">
-                                    <img src="https://ui-avatars.com/api/?name=User+1&background=random" class="avatar"
-                                        alt="User 1">
-                                    <img src="https://ui-avatars.com/api/?name=User+2&background=random" class="avatar"
-                                        alt="User 2">
-                                    <img src="https://ui-avatars.com/api/?name=User+3&background=random" class="avatar"
-                                        alt="User 3">
-                                </div>
-                            </td>
-                            <td><span class="badge badge-purple">listing</span></td>
-                            <td>
-                                <div class="counter-control">
-                                    <button class="count-btn">-</button>
-                                    <span>0</span>
-                                    <button class="count-btn">+</button>
-                                </div>
-                            </td>
-                            <td>
-                                <button class="btn btn-xs btn-success">Start</button>
-                                <button class="btn btn-xs btn-danger">Delete</button>
-                            </td>
-                            <td></td>
-                        </tr>
+            <div class="hero-visual">
+                <div class="floating-card card-1">
+                    <div class="card-header">
+                        <span>ผลการแข่งขัน</span>
+                        <span class="badge badge-success">ชนะ</span>
+                    </div>
+                    <div class="player-stack" style="margin: 10px 0;">
+                        <img src="https://ui-avatars.com/api/?name=User+1&background=random" class="avatar">
+                        <img src="https://ui-avatars.com/api/?name=User+2&background=random" class="avatar">
+                    </div>
+                    <div class="score">21 - 19</div>
+                </div>
 
-                        <!-- Item 19 -->
-                        <tr>
-                            <td>19</td>
-                            <td>
-                                <div class="player-stack">
-                                    <img src="https://ui-avatars.com/api/?name=User+4&background=random" class="avatar"
-                                        alt="User 4">
-                                    <img src="https://ui-avatars.com/api/?name=User+5&background=random" class="avatar"
-                                        alt="User 5">
-                                </div>
-                            </td>
-                            <td><span class="badge badge-blue">finished</span></td>
-                            <td>
-                                <div class="counter-control">
-                                    <button class="count-btn">-</button>
-                                    <span>2</span>
-                                    <button class="count-btn">+</button>
-                                </div>
-                            </td>
-                            <td>เล่น 12 วินาที</td>
-                            <td>รอผู้เล่นลงผล</td>
-                        </tr>
+                <div class="floating-card card-2">
+                    <div class="card-header">
+                        <span>คิวถัดไป</span>
+                        <span class="badge badge-blue">รอเล่น</span>
+                    </div>
+                    <div class="player-stack" style="justify-content: center; margin-top: 10px;">
+                        <img src="https://ui-avatars.com/api/?name=Me&background=random" class="avatar">
+                    </div>
+                </div>
 
-                        <!-- Item 17 (Finished with Score) -->
-                        <tr class="highlight-row">
-                            <td>17</td>
-                            <td>
-                                <div class="player-stack">
-                                    <img src="https://ui-avatars.com/api/?name=User+6&background=random" class="avatar">
-                                    <img src="https://ui-avatars.com/api/?name=User+7&background=random" class="avatar">
-                                    <img src="https://ui-avatars.com/api/?name=User+8&background=random" class="avatar">
-                                    <img src="https://ui-avatars.com/api/?name=User+9&background=random" class="avatar">
+                <div class="shuttle-decoration">🏸</div>
+            </div>
+        </header>
+
+
+        <!-- Live Ticker -->
+        <div class="live-ticker-wrap">
+            <div class="ticker-heading">ผลการแข่งสด</div>
+            <div class="ticker-content">
+                <div class="ticker-item">🎾 สนาม 1: แพม ชนะ โจ (21-19)</div>
+                <div class="ticker-item">🔥 มาแรง: มอส ชนะ 5 เกมติด!</div>
+                <div class="ticker-item">🏆 รายการแข่ง: รอบชิงชนะเลิศ เริ่มใน 10 นาที</div>
+                <div class="ticker-item">🎾 สนาม 5: คู่ผสม - แมตช์พอยต์!</div>
+                <div class="ticker-item">👟 ร้านค้า: Yonex Astrox - ของเข้าแล้ว</div>
+            </div>
+        </div>
+
+        <section class="landing-section" id="how-it-works">
+            <h2 class="section-title text-center">ขั้นตอน<span class="text-gradient">การใช้งาน</span></h2>
+            <div class="steps-container">
+                <div class="step-card">
+                    <div class="step-number">01</div>
+                    <h3>เข้าร่วมก๊วน</h3>
+                    <p>หาก๊วนที่เปิดรับหรือสร้างก๊วนของคุณเองได้ทันที</p>
+                </div>
+                <div class="step-line"></div>
+                <div class="step-card">
+                    <div class="step-number">02</div>
+                    <h3>เข้าคิวอัตโนมัติ</h3>
+                    <p>ระบบจัดคิวอัจฉริยะ ให้ทุกคนได้เล่นอย่างเท่าเทียม</p>
+                </div>
+                <div class="step-line"></div>
+                <div class="step-card">
+                    <div class="step-number">03</div>
+                    <h3>เลื่อนระดับ</h3>
+                    <p>ชนะเกม เก็บแต้ม และไต่อันดับกระดานผู้นำ</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="landing-section bg-darker">
+            <h2 class="section-title text-center">ความเห็นจาก<span class="text-gradient">ผู้ใช้งานจริง</span></h2>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="quote-icon">❝</div>
+                    <p>"วิธีที่ดีที่สุดในการจัดการก๊วนประจำสัปดาห์ ไม่ต้องเถียงกันว่าใครจะได้เล่นตาต่อไป!"</p>
+                    <div class="user-profile">
+                        <img src="https://ui-avatars.com/api/?name=Sarah+J&background=random" class="avatar">
+                        <div>
+                            <div class="user-name">Sarah J.</div>
+                            <div class="user-role">ผู้จัดก๊วน</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="quote-icon">❝</div>
+                    <p>"ชอบที่ดูอัตราการชนะได้ มันช่วยกระตุ้นให้ผมอยากเก่งขึ้นทุกอาทิตย์เลย"</p>
+                    <div class="user-profile">
+                        <img src="https://ui-avatars.com/api/?name=Mike+T&background=random" class="avatar">
+                        <div>
+                            <div class="user-name">Mike T.</div>
+                            <div class="user-role">นักกีฬามือโปร</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="quote-icon">❝</div>
+                    <p>"จองสนามง่ายกว่าที่เคย ระบบจองลื่นไหลมาก"</p>
+                    <div class="user-profile">
+                        <img src="https://ui-avatars.com/api/?name=Amy+L&background=random" class="avatar">
+                        <div>
+                            <div class="user-name">Amy L.</div>
+                            <div class="user-role">ผู้เล่นทั่วไป</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="landing-section" id="pricing">
+            <h2 class="section-title text-center">แพ็กเกจ<span class="text-gradient">ราคา</span></h2>
+            <div class="pricing-container">
+                <div class="pricing-card">
+                    <div class="plan-name">เริ่มต้น</div>
+                    <div class="plan-price">ฟรี</div>
+                    <ul class="plan-features">
+                        <li>✅ เข้าร่วมก๊วนสาธารณะ</li>
+                        <li>✅ ดูสถิติพื้นฐาน</li>
+                        <li>✅ สร้างคิวส่วนตัว 1 คิว</li>
+                    </ul>
+                    <button class="btn btn-outline" style="width:100%">สมัครฟรี</button>
+                </div>
+                <div class="pricing-card featured">
+                    <div class="popular-badge">ยอดนิยม</div>
+                    <div class="plan-name">โปร</div>
+                    <div class="plan-price">$9<span class="period">/เดือน</span></div>
+                    <ul class="plan-features">
+                        <li>✅ ทุกอย่างในแพ็กเกจเริ่มต้น</li>
+                        <li>✅ วิเคราะห์สถิติขั้นสูง</li>
+                        <li>✅ ซัพพอร์ตด่วนพิเศษ</li>
+                        <li>✅ สร้างก๊วนส่วนตัว</li>
+                    </ul>
+                    <button class="btn btn-primary" style="width:100%">สมัครโปร</button>
+                </div>
+                <div class="pricing-card">
+                    <div class="plan-name">คลับ</div>
+                    <div class="plan-price">$29<span class="period">/เดือน</span></div>
+                    <ul class="plan-features">
+                        <li>✅ ทุกอย่างในแพ็กเกจโปร</li>
+                        <li>✅ จัดการหลาย สนามแบด</li>
+                        <li>✅ กระดานผู้นำประจำคลับ</li>
+                        <li>✅ เข้าถึง API</li>
+                    </ul>
+                    <button class="btn btn-outline" style="width:100%">ติดต่อฝ่ายขาย</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="landing-section" id="faq">
+            <h2 class="section-title text-center">คำถามที่พบบ่อย <span class="text-gradient">(FAQ)</span></h2>
+            <div class="faq-container">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>ใช้งานฟรีหรือไม่?</span>
+                        <span class="toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        เรามีแพ็กเกจเริ่มต้นที่ให้คุณใช้งานได้ฟรีตลอดไป
+                        สำหรับผู้ที่ต้องการฟีเจอร์เพิ่มเติมสามารถอัปเกรดเป็น Pro ได้
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>ระบบจัดคิวทำงานอย่างไร?</span>
+                        <span class="toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        ระบบคำนวณจากจำนวนเกมที่เล่นและเวลาพัก เพื่อให้ทุกคนได้ลงสนามอย่างยุติธรรมที่สุด
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>สร้างคลับของตัวเองได้ไหม?</span>
+                        <span class="toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        ได้แน่นอน! คุณสามารถสร้างคลับ จัดการสมาชิก และมีกระดานผู้นำเฉพาะกลุ่มของคุณเองได้
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="landing-section bg-gradient-brand text-center" id="download" style="padding: 80px 20px;">
+            <h2 class="section-title" style="margin-bottom: 20px;">พร้อมจะแบดมินตันหรือยัง?</h2>
+            <p class="hero-subtitle" style="margin-bottom: 40px;">ดาวน์โหลดแอปพลิเคชันได้แล้ววันนี้ ทั้ง iOS และ Android
+            </p>
+            <div class="download-buttons">
+                <button class="btn btn-store">
+                    <span class="store-icon">🍎</span>
+                    <div class="store-text">
+                        <span class="small">ดาวน์โหลดที่</span>
+                        <span class="large">App Store</span>
+                    </div>
+                </button>
+                <button class="btn btn-store">
+                    <span class="store-icon">🤖</span>
+                    <div class="store-text">
+                        <span class="small">ดาวน์โหลดจาก</span>
+                        <span class="large">Google Play</span>
+                    </div>
+                </button>
+            </div>
+            <div class="app-mockup">
+                <!-- Placeholder for app screenshot if needed -->
+            </div>
+        </section>
+        <footer class="landing-footer">
+            <div class="footer-links">
+                <span>© 2025 Badminton Party</span>
+                <a href="#">ความเป็นส่วนตัว</a>
+                <a href="#">ข้อกำหนด</a>
+                <a href="#">ติดต่อเรา</a>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Main Application (Hidden by default) -->
+    <div id="app-container" style="display: none;">
+        <div class="sidebar">
+            <div class="logo-container">
+                <div class="logo-icon">🏸</div>
+                <h3>Badminton Party</h3>
+            </div>
+
+            <div class="nav-group-title">Pages</div>
+            <ul class="nav-links">
+                <li class="nav-item" data-target="home-page">
+                    <span>🏠</span> Home
+                </li>
+                <li class="nav-item" data-target="profile-page">
+                    <span>👤</span> Profile
+                </li>
+                <li class="nav-item" data-target="chat-page">
+                    <span>💬</span> Chat
+                </li>
+                <li class="nav-item" data-target="courts-page">
+                    <span>📍</span> สนามแบด
+                </li>
+                <li class="nav-item active" data-target="party-list-page">
+                    <span>📋</span> Party Lists
+                </li>
+                <li class="nav-item" data-target="my-party-page">
+                    <span>🎉</span> My Party
+                </li>
+                <li class="nav-item" data-target="shop-page">
+                    <span>🛒</span> Shop
+                </li>
+                <li class="nav-item" data-target="leaderboard-page">
+                    <span>🏆</span> Leaderboard
+                </li>
+            </ul>
+        </div>
+
+        <div class="main-content">
+            <!-- Party List Page -->
+            <div id="party-list-page" class="page-container active">
+                <div class="page-header">
+                    <h1 class="page-title">สร้างห้องแบดมินตัน</h1>
+                    <button class="btn btn-outline">↻ รีโหลด</button>
+                </div>
+
+                <div class="card">
+                    <button id="create-game-btn" class="btn btn-primary">+ สร้างเกมใหม่</button>
+                </div>
+
+                <!-- Dashboard Content Placeholder -->
+                <div class="card">
+                    <div class="card-header">
+                        <h3>รายการเกม</h3>
+                        <div class="card-controls">
+                            <button class="icon-btn">−</button>
+                        </div>
+                    </div>
+
+                    <div class="table-responsive">
+                        <table class="games-table">
+                            <thead>
+                                <tr>
+                                    <th>ID</th>
+                                    <th>ผู้เล่น</th>
+                                    <th>สถานะ</th>
+                                    <th>ลูกแบด</th>
+                                    <th>ดำเนินการ</th>
+                                    <th>คะแนน</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <!-- Item 20 -->
+                                <tr>
+                                    <td>20</td>
+                                    <td>
+                                        <div class="player-stack">
+                                            <img src="https://ui-avatars.com/api/?name=User+1&background=random"
+                                                class="avatar" alt="User 1">
+                                            <img src="https://ui-avatars.com/api/?name=User+2&background=random"
+                                                class="avatar" alt="User 2">
+                                            <img src="https://ui-avatars.com/api/?name=User+3&background=random"
+                                                class="avatar" alt="User 3">
+                                        </div>
+                                    </td>
+                                    <td><span class="badge badge-purple">กำลังหาคน</span></td>
+                                    <td>
+                                        <div class="counter-control">
+                                            <button class="count-btn">-</button>
+                                            <span>0</span>
+                                            <button class="count-btn">+</button>
+                                        </div>
+                                    </td>
+                                    <td>
+                                        <button class="btn btn-xs btn-success">▶ เริ่ม</button>
+                                        <button class="btn btn-xs btn-danger">⨉ ลบ</button>
+                                    </td>
+                                    <td></td>
+                                </tr>
+
+                                <!-- Item 19 -->
+                                <tr>
+                                    <td>19</td>
+                                    <td>
+                                        <div class="player-stack">
+                                            <img src="https://ui-avatars.com/api/?name=User+4&background=random"
+                                                class="avatar" alt="User 4">
+                                            <img src="https://ui-avatars.com/api/?name=User+5&background=random"
+                                                class="avatar" alt="User 5">
+                                        </div>
+                                    </td>
+                                    <td><span class="badge badge-blue">จบเกม</span></td>
+                                    <td>
+                                        <div class="counter-control">
+                                            <button class="count-btn">-</button>
+                                            <span>2</span>
+                                            <button class="count-btn">+</button>
+                                        </div>
+                                    </td>
+                                    <td>เล่น 12 วินาที</td>
+                                    <td>รอลงคะแนน</td>
+                                </tr>
+
+                                <!-- Item 17 (Finished with Score) -->
+                                <tr class="highlight-row">
+                                    <td>17</td>
+                                    <td>
+                                        <div class="player-stack">
+                                            <img src="https://ui-avatars.com/api/?name=User+6&background=random"
+                                                class="avatar">
+                                            <img src="https://ui-avatars.com/api/?name=User+7&background=random"
+                                                class="avatar">
+                                            <img src="https://ui-avatars.com/api/?name=User+8&background=random"
+                                                class="avatar">
+                                            <img src="https://ui-avatars.com/api/?name=User+9&background=random"
+                                                class="avatar">
+                                        </div>
+                                    </td>
+                                    <td><span class="badge badge-blue">จบเกม</span></td>
+                                    <td>
+                                        <div class="counter-control">
+                                            <button class="count-btn">-</button>
+                                            <span>1</span>
+                                            <button class="count-btn">+</button>
+                                        </div>
+                                    </td>
+                                    <td>เล่น 18 วินาที</td>
+                                    <td>
+                                        <div class="score-display">
+                                            <span class="badge badge-info">ลงผล</span>
+                                            <div class="score-detail">
+                                                <strong>2 เซต</strong><br>
+                                                21 : 14<br>
+                                                21 : 11
+                                            </div>
+                                        </div>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Game Board Page (Hidden by default, toggled via script) -->
+            <div id="game-board-page" class="page-container">
+                <div class="page-header">
+                    <div style="display: flex; align-items: center; gap: 10px;">
+                        <img src="https://ui-avatars.com/api/?name=User&background=random" class="avatar"
+                            style="width: 30px; height: 30px;">
+                        <h1 class="page-title">การแข่งขัน</h1>
+                    </div>
+                    <button class="icon-btn" onclick="toggleGameBoard(false)">✕</button>
+                </div>
+
+                <div class="card" style="background: white; height: 100%;">
+                    <div class="board-container">
+                        <!-- Game Column -->
+                        <div class="board-column col-game" ondrop="drop(event)" ondragover="allowDrop(event)">
+                            <div class="column-header">
+                                <span>เกม</span>
+                                <div>
+                                    <span>ลูกแบด 0 ⌄</span>
+                                    <button class="btn btn-xs btn-primary">▶</button>
+                                    <button class="btn btn-xs" style="background:orange; color:white">≡</button>
+                                    <button class="btn btn-xs btn-danger">⟳</button>
                                 </div>
-                            </td>
-                            <td><span class="badge badge-blue">finished</span></td>
-                            <td>
-                                <div class="counter-control">
-                                    <button class="count-btn">-</button>
-                                    <span>1</span>
-                                    <button class="count-btn">+</button>
+                            </div>
+                            <div class="court-box">
+                                <div class="court-net"></div>
+                                <div class="court-slot" id="slot-1" ondrop="drop(event)" ondragover="allowDrop(event)">
+                                    <span class="slot-label">A1</span>
                                 </div>
-                            </td>
-                            <td>เล่น 18 วินาที</td>
-                            <td>
-                                <div class="score-display">
-                                    <span class="badge badge-info">ลงผล</span>
-                                    <div class="score-detail">
-                                        <strong>2 set</strong><br>
-                                        21 : 14<br>
-                                        21 : 11
+                                <div class="court-slot" id="slot-2" ondrop="drop(event)" ondragover="allowDrop(event)">
+                                    <span class="slot-label">A2</span>
+                                </div>
+                                <div class="court-slot" id="slot-3" ondrop="drop(event)" ondragover="allowDrop(event)">
+                                    <span class="slot-label">B1</span>
+                                </div>
+                                <div class="court-slot" id="slot-4" ondrop="drop(event)" ondragover="allowDrop(event)">
+                                    <span class="slot-label">B2</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Ready Column -->
+                        <div class="board-column col-ready" ondrop="drop(event)" ondragover="allowDrop(event)">
+                            <div class="column-header">
+                                <span>รอเล่น</span>
+                            </div>
+                            <div id="ready-players-container" style="display: flex; flex-wrap: wrap; gap: 10px;">
+                                <!-- Dynamic Players will appear here -->
+                            </div>
+                        </div>
+
+                        <!-- Playing Column -->
+                        <div class="board-column col-playing" ondrop="drop(event)" ondragover="allowDrop(event)">
+                            <div class="column-header">กำลังเล่น</div>
+                        </div>
+
+                        <!-- Listing Column -->
+                        <div class="board-column col-listing" ondrop="drop(event)" ondragover="allowDrop(event)">
+                            <div class="column-header">กำลังจัด</div>
+                        </div>
+
+                        <!-- Break Column -->
+                        <div class="board-column col-break" ondrop="drop(event)" ondragover="allowDrop(event)">
+                            <div class="column-header">พัก</div>
+                        </div>
+
+                        <!-- Finish Column -->
+                        <div class="board-column col-finish" ondrop="drop(event)" ondragover="allowDrop(event)">
+                            <div class="column-header">จบแล้ว</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- สนามแบด Page -->
+            <div id="courts-page" class="page-container" style="max-width: 1200px; margin: 0 auto;">
+                <div class="page-header">
+                    <h1 class="page-title">สนามแบดแนะนำ</h1>
+                    <div class="search-bar">
+                        <input type="text" placeholder="ค้นหาสถานที่..."
+                            style="padding: 8px 16px; border-radius: 20px; border: 1px solid #cbd5e1; outline: none;">
+                    </div>
+                </div>
+
+                <div class="courts-grid">
+                    <!-- Court 1 -->
+                    <div class="court-card">
+                        <div class="court-image" onclick="openCourtDetail()"
+                            style="background-image: url('https://images.unsplash.com/photo-1626224583764-847890e0e99b?q=80&w=800&auto=format&fit=crop');">
+                            <span class="badge badge-success court-status">เปิดอยู่</span>
+                        </div>
+                        <div class="court-details">
+                            <div class="court-header-row">
+                                <h3 class="court-name">Winner Sports Club</h3>
+                                <span class="court-rating">★ 4.8</span>
+                            </div>
+                            <p class="court-location">📍 Bang Na, Bangkok</p>
+                            <div class="court-info-row">
+                                <span>🏸 12 สนามแบด</span>
+                                <span>💰 250 THB/hr</span>
+                            </div>
+                            <div class="court-tags">
+                                <span class="tag">ที่จอดรถ</span>
+                                <span class="tag">แอร์</span>
+                                <span class="tag">ร้านขายอุปกรณ์</span>
+                            </div>
+                            <button class="btn btn-primary" style="width: 100%; margin-top: 15px;"
+                                onclick="openCourtDetail()">จองเลย</button>
+                        </div>
+                    </div>
+
+                    <!-- Court 2 -->
+                    <div class="court-card">
+                        <div class="court-image" onclick="openCourtDetail()"
+                            style="background-image: url('https://images.unsplash.com/photo-1613918108466-292b78a8ef95?q=80&w=800&auto=format&fit=crop');">
+                            <span class="badge badge-warning court-status">ใกล้ปิด</span>
+                        </div>
+                        <div class="court-details">
+                            <div class="court-header-row">
+                                <h3 class="court-name">Smash Arena</h3>
+                                <span class="court-rating">★ 4.5</span>
+                            </div>
+                            <p class="court-location">📍 Rama 9, Bangkok</p>
+                            <div class="court-info-row">
+                                <span>🏸 8 สนามแบด</span>
+                                <span>💰 300 THB/hr</span>
+                            </div>
+                            <div class="court-tags">
+                                <span class="tag">ห้องอาบน้ำ</span>
+                                <span class="tag">คาเฟ่</span>
+                            </div>
+                            <button class="btn btn-primary" style="width: 100%; margin-top: 15px;">จองเลย</button>
+                        </div>
+                    </div>
+
+                    <!-- Court 3 -->
+                    <div class="court-card">
+                        <div class="court-image" onclick="openCourtDetail()"
+                            style="background-image: url('https://plus.unsplash.com/premium_photo-1676634832558-6654a134e920?q=80&w=800&auto=format&fit=crop');">
+                            <span class="badge badge-success court-status">เปิดอยู่</span>
+                        </div>
+                        <div class="court-details">
+                            <div class="court-header-row">
+                                <h3 class="court-name">Badminton Park</h3>
+                                <span class="court-rating">★ 4.2</span>
+                            </div>
+                            <p class="court-location">📍 Ladprao, Bangkok</p>
+                            <div class="court-info-row">
+                                <span>🏸 20 สนามแบด</span>
+                                <span>💰 180 THB/hr</span>
+                            </div>
+                            <div class="court-tags">
+                                <span class="tag">ที่จอดรถ</span>
+                                <span class="tag">เช่าอุปกรณ์</span>
+                            </div>
+
+                            <!-- Court Detail Page (Hidden by default) -->
+                            <div id="court-detail-page" class="page-container"
+                                style="max-width: 1000px; margin: 0 auto;">
+                                <div style="margin-bottom: 20px;">
+                                    <button class="btn btn-outline" onclick="backToสนามแบด()">← กลับหน้าสนามแบด</button>
+                                </div>
+
+                                <div class="card p-0" style="overflow: hidden;">
+                                    <div class="court-hero"
+                                        style="height: 300px; background-image: url('https://images.unsplash.com/photo-1626224583764-847890e0e99b?q=80&w=1200&auto=format&fit=crop'); background-size: cover; background-position: center;">
+                                    </div>
+                                    <div class="court-detail-content" style="padding: 30px;">
+                                        <div class="court-header-row">
+                                            <div>
+                                                <h1 class="court-detail-title" style="margin-bottom: 5px;">Winner Sports
+                                                    Club
+                                                </h1>
+                                                <p class="court-location">📍 Bang Na, Bangkok • 1.2km away</p>
+                                            </div>
+                                            <div class="text-right">
+                                                <div class="court-rating-large"
+                                                    style="font-size: 2rem; font-weight: 800; color: var(--warning);">★
+                                                    4.8
+                                                </div>
+                                                <div style="color: var(--text-muted);">(1,204 reviews)</div>
+                                            </div>
+                                        </div>
+
+                                        <hr style="margin: 20px 0; border: 0; border-top: 1px solid #f1f5f9;">
+
+                                        <div class="detail-section">
+                                            <h3>สิ่งอำนวยความสะดวก</h3>
+                                            <div class="amenities-grid">
+                                                <div class="amenity-item">🅿️ Parking</div>
+                                                <div class="amenity-item">❄️ Air Conditioning</div>
+                                                <div class="amenity-item">🚿 Shower</div>
+                                                <div class="amenity-item">🥤 Drinks Shop</div>
+                                                <div class="amenity-item">👟 Pro Shop</div>
+                                                <div class="amenity-item">🔒 Lockers</div>
+                                            </div>
+                                        </div>
+
+                                        <hr style="margin: 20px 0; border: 0; border-top: 1px solid #f1f5f9;">
+
+                                        <div class="detail-section">
+                                            <h3>ราคา</h3>
+                                            <table class="price-table" style="width: 100%; border-collapse: collapse;">
+                                                <tr style="background: #f8fafc;">
+                                                    <th
+                                                        style="padding: 10px; text-align: left; border-radius: 8px 0 0 8px;">
+                                                        Time Slot</th>
+                                                    <th
+                                                        style="padding: 10px; text-align: right; border-radius: 0 8px 8px 0;">
+                                                        Price / Hr</th>
+                                                </tr>
+                                                <tr>
+                                                    <td style="padding: 10px; border-bottom: 1px solid #f1f5f9;">09:00 -
+                                                        17:00
+                                                        (นอกเวลาพีค)</td>
+                                                    <td
+                                                        style="padding: 10px; text-align: right; border-bottom: 1px solid #f1f5f9; font-weight: 600;">
+                                                        180 THB</td>
+                                                </tr>
+                                                <tr>
+                                                    <td style="padding: 10px; border-bottom: 1px solid #f1f5f9;">17:00 -
+                                                        24:00
+                                                        (เวลาพีค)</td>
+                                                    <td
+                                                        style="padding: 10px; text-align: right; border-bottom: 1px solid #f1f5f9; font-weight: 600;">
+                                                        250 THB</td>
+                                                </tr>
+                                                <tr>
+                                                    <td style="padding: 10px;">วันหยุด & นักขัตฤกษ์</td>
+                                                    <td style="padding: 10px; text-align: right; font-weight: 600;">250
+                                                        THB</td>
+                                                </tr>
+                                            </table>
+                                        </div>
+
+                                        <div style="margin-top: 30px; display: flex; gap: 15px;">
+                                            <button class="btn btn-outline" style="flex: 1;">โทรเลย 📞</button>
+                                            <button class="btn btn-primary" style="flex: 2;">จองสนาม 📅</button>
+                                        </div>
                                     </div>
                                 </div>
-                            </td>
-                        </tr>
-                    </tbody>
-                </table>
-            </div>
-        </div>
-    </div>
-
-    <!-- Game Board Page (Hidden by default, toggled via script) -->
-    <div id="game-board-page" class="page-container">
-        <div class="page-header">
-            <div style="display: flex; align-items: center; gap: 10px;">
-                <img src="https://ui-avatars.com/api/?name=User&background=random" class="avatar"
-                    style="width: 30px; height: 30px;">
-                <h1 class="page-title">Game Making</h1>
-            </div>
-            <button class="icon-btn" onclick="toggleGameBoard(false)">✕</button>
-        </div>
-
-        <div class="card" style="background: white; height: 100%;">
-            <div class="board-container">
-                <!-- Game Column -->
-                <div class="board-column col-game">
-                    <div class="column-header">
-                        <span>Game</span>
-                        <div>
-                            <span>ขนไก่ 0 ⌄</span>
-                            <button class="btn btn-xs btn-primary">▶</button>
-                            <button class="btn btn-xs" style="background:orange; color:white">≡</button>
-                            <button class="btn btn-xs btn-danger">⟳</button>
+                            </div>
+                            <button class="btn btn-primary" style="width: 100%; margin-top: 15px;">จองเลย</button>
                         </div>
                     </div>
-                    <div class="court-box"></div>
+                </div>
+            </div>
+
+            <!-- Profile Page -->
+            <div id="profile-page" class="page-container" style="max-width: 1000px; margin: 0 auto;">
+                <div class="profile-header-card">
+                    <div class="profile-cover"></div>
+                    <div class="profile-user-info">
+                        <div class="profile-avatar-container">
+                            <img src="https://ui-avatars.com/api/?name=Actse&background=random&size=150"
+                                class="profile-avatar-large">
+                            <span class="profile-level-badge">LV: 42</span>
+                        </div>
+                        <div class="profile-details">
+                            <div class="profile-name-row">
+                                <h1 class="profile-name">Actse</h1>
+                                <span class="badge badge-purple">นักกีฬามือโปร</span>
+                            </div>
+                            <div class="profile-id">ID: #839201</div>
+                            <div class="profile-bio">Badminton enthusiast. Love smashing! 🏸</div>
+                        </div>
+                        <button class="btn btn-outline edit-profile-btn">แก้ไขโปรไฟล์</button>
+                    </div>
                 </div>
 
-                <!-- Ready Column -->
-                <div class="board-column col-ready">
-                    <div class="column-header">
-                        <span>Ready</span>
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-icon icon-blue">🏸</div>
+                        <div class="stat-value">124</div>
+                        <div class="stat-label">เกมที่เล่น</div>
                     </div>
-                    <div style="display: flex; flex-wrap: wrap; gap: 10px;">
-                        <!-- Player Card -->
-                        <div class="board-item wide">
-                            <span class="level-badge">LV: 15</span>
-                            <div class="add-btn-circle">+</div>
-                            <img src="https://ui-avatars.com/api/?name=Pam&background=random"
-                                class="player-avatar-large">
-                            <div class="player-info-mini">
-                                <div class="player-name">แพมแพม</div>
-                                <div class="player-stats">384042 นาที 4 เกม</div>
+                    <div class="stat-card">
+                        <div class="stat-icon icon-green">🏆</div>
+                        <div class="stat-value">68%</div>
+                        <div class="stat-label">อัตราชนะ</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon icon-orange">⏱️</div>
+                        <div class="stat-value">42h</div>
+                        <div class="stat-label">เวลาในสนาม</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon icon-pink">🔥</div>
+                        <div class="stat-value">5</div>
+                        <div class="stat-label">ชนะต่อเนื่อง</div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-header">
+                        <h3>ประวัติการแข่ง</h3>
+                        <button class="btn btn-xs btn-outline">ดูทั้งหมด</button>
+                    </div>
+                    <div class="table-responsive">
+                        <table class="games-table">
+                            <thead>
+                                <tr>
+                                    <th>วันที่</th>
+                                    <th>คู่หู</th>
+                                    <th>คู่แข่ง</th>
+                                    <th>คะแนน</th>
+                                    <th>ผล< </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>วันนี้, 10:30</td>
+                                    <td>
+                                        <div class="player-stack">
+                                            <img src="https://ui-avatars.com/api/?name=Me&background=random"
+                                                class="avatar">
+                                            <img src="https://ui-avatars.com/api/?name=Pam&background=random"
+                                                class="avatar">
+                                        </div>
+                                    </td>
+                                    <td>
+                                        <div class="player-stack">
+                                            <img src="https://ui-avatars.com/api/?name=Tom&background=random"
+                                                class="avatar">
+                                            <img src="https://ui-avatars.com/api/?name=Jerry&background=random"
+                                                class="avatar">
+                                        </div>
+                                    </td>
+                                    <td>21-18, 21-15</td>
+                                    <td><span class="badge badge-success"
+                                            style="background:#10b981; color:white">ชนะ</span>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>เมื่อวาน</td>
+                                    <td>
+                                        <div class="player-stack">
+                                            <img src="https://ui-avatars.com/api/?name=Me&background=random"
+                                                class="avatar">
+                                            <img src="https://ui-avatars.com/api/?name=John&background=random"
+                                                class="avatar">
+                                        </div>
+                                    </td>
+                                    <td>
+                                        <div class="player-stack">
+                                            <img src="https://ui-avatars.com/api/?name=Coach&background=random"
+                                                class="avatar">
+                                            <img src="https://ui-avatars.com/api/?name=K&background=random"
+                                                class="avatar">
+                                        </div>
+                                    </td>
+                                    <td>15-21, 19-21</td>
+                                    <td><span class="badge badge-danger"
+                                            style="background:#ef4444; color:white">LOSS</span>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Home Page -->
+            <div id="home-page" class="page-container" style="max-width: 1200px; margin: 0 auto;">
+                <header class="hero-section">
+                    <div class="hero-content">
+                        <h1 class="hero-title">ยกระดับ<span class="text-gradient">เกมแบดมินตันของคุณ</span></h1>
+                        <p class="hero-subtitle">เครื่องมือที่ดีที่สุดสำหรับการจัดคิว นับคะแนน และจัดการ
+                            ปาร์ตี้แบดมินตันอย่างยุติธรรม</p>
+                        <button class="btn btn-primary btn-large"
+                            onclick="document.querySelector('[data-target=\'party-list-page\']').click()">เริ่มเล่น
+                            🏸</button>
+                    </div>
+                    <div class="hero-image">
+                        <div class="shuttle-icon">🏸</div>
+                    </div>
+                </header>
+
+                <section class="features-section">
+                    <div class="feature-card">
+                        <div class="feature-icon">⚖️</div>
+                        <h3>ระบบคิวที่ยุติธรรม</h3>
+                        <p>ระบบหมุนเวียนอัตโนมัติช่วยให้ทุกคนได้เล่นอย่างเท่าเทียมกัน</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">📊</div>
+                        <h3>ผลคะแนนสด</h3>
+                        <p>สกอร์บอร์ดเรียลไทม์สำหรับทุกสนามพร้อมประวัติการแข่งขันอย่างละเอียด</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">📈</div>
+                        <h3>สถิติผู้เล่น</h3>
+                        <p>ติดตามจำนวนเกม อัตราการชนะ และระดับความสามารถ</p>
+                    </div>
+                </section>
+            </div>
+
+            <!-- Chat Page -->
+            <div id="chat-page" class="page-container" style="height: calc(100vh - 60px);">
+                <div class="chat-layout">
+                    <!-- Sidebar / User List -->
+                    <div class="chat-sidebar">
+                        <div class="chat-header">
+                            <h3>ข้อความ</h3>
+                            <button class="icon-btn-small">✎</button>
+                        </div>
+                        <div class="chat-search">
+                            <input type="text" placeholder="ค้นหา...">
+                        </div>
+                        <div class="chat-list">
+                            <!-- Chat Item 1 -->
+                            <div class="chat-item active">
+                                <img src="https://ui-avatars.com/api/?name=Badminton+Group&background=random"
+                                    class="avatar">
+                                <div class="chat-info">
+                                    <div class="chat-name">Badminton Saturday</div>
+                                    <div class="chat-preview">Are we playing this week?</div>
+                                </div>
+                                <div class="chat-meta">
+                                    <span class="time">10:30 AM</span>
+                                    <span class="badge-count">2</span>
+                                </div>
+                            </div>
+                            <!-- Chat Item 2 -->
+                            <div class="chat-item">
+                                <img src="https://ui-avatars.com/api/?name=Pam+Pam&background=random" class="avatar">
+                                <div class="chat-info">
+                                    <div class="chat-name">Pam Pam</div>
+                                    <div class="chat-preview">See you at the court!</div>
+                                </div>
+                                <div class="chat-meta">
+                                    <span class="time">เมื่อวาน</span>
+                                </div>
+                            </div>
+                            <!-- Chat Item 3 -->
+                            <div class="chat-item">
+                                <img src="https://ui-avatars.com/api/?name=Coach+K&background=random" class="avatar">
+                                <div class="chat-info">
+                                    <div class="chat-name">Coach K</div>
+                                    <div class="chat-preview">Great game last night.</div>
+                                </div>
+                                <div class="chat-meta">
+                                    <span class="time">จันทร์</span>
+                                </div>
                             </div>
                         </div>
-                        <div class="board-item wide">
-                            <span class="level-badge">LV: 23</span>
-                            <div class="add-btn-circle">+</div>
-                            <img src="https://ui-avatars.com/api/?name=Moss&background=random"
-                                class="player-avatar-large">
-                            <div class="player-info-mini">
-                                <div class="player-name">มอส</div>
-                                <div class="player-stats">489225 นาที 4 เกม</div>
+                    </div>
+
+                    <!-- Chat Main Area -->
+                    <div class="chat-main">
+                        <div class="chat-main-header">
+                            <div class="header-info">
+                                <img src="https://ui-avatars.com/api/?name=Badminton+Group&background=random"
+                                    class="avatar-small">
+                                <div>
+                                    <div class="header-name">Badminton Saturday</div>
+                                    <div class="header-status">8 members • Online</div>
+                                </div>
+                            </div>
+                            <div class="header-actions">
+                                <button class="icon-btn">📞</button>
+                                <button class="icon-btn">📹</button>
+                                <button class="icon-btn">ℹ</button>
                             </div>
                         </div>
-                        <div class="board-item wide">
-                            <span class="level-badge">LV: 22</span>
-                            <div class="add-btn-circle">+</div>
-                            <img src="https://ui-avatars.com/api/?name=Por&background=random"
-                                class="player-avatar-large">
-                            <div class="player-info-mini">
-                                <div class="player-name">ปป</div>
-                                <div class="player-stats">471756 นาที 4 เกม</div>
+
+                        <div class="chat-messages">
+                            <div class="message-date">วันนี้</div>
+
+                            <div class="message received">
+                                <img src="https://ui-avatars.com/api/?name=John+D&background=random"
+                                    class="avatar-mini">
+                                <div class="message-content">
+                                    <div class="message-sender">John</div>
+                                    <div class="message-text">ทุกคนพร้อมรึยัง? 🏸</div>
+                                    <div class="message-time">10:15 AM</div>
+                                </div>
+                            </div>
+
+                            <div class="message sent">
+                                <div class="message-content">
+                                    <div class="message-text">กำลังไป! อีก 20 นาทีถึง</div>
+                                    <div class="message-time">10:20 AM</div>
+                                </div>
+                            </div>
+
+                            <div class="message received">
+                                <img src="https://ui-avatars.com/api/?name=Pam+P&background=random" class="avatar-mini">
+                                <div class="message-content">
+                                    <div class="message-sender">Pam</div>
+                                    <div class="message-text">อย่าลืมเตรียมลูกแบดมาเพิ่มด้วยนะ!</div>
+                                    <div class="message-time">10:30 AM</div>
+                                </div>
                             </div>
                         </div>
-                        <div class="board-item wide">
-                            <span class="level-badge">LV: 15</span>
-                            <div class="add-btn-circle">+</div>
-                            <img src="https://ui-avatars.com/api/?name=Man&background=random"
-                                class="player-avatar-large">
-                            <div class="player-info-mini">
-                                <div class="player-name">แมน</div>
-                                <div class="player-stats">384041 นาที 4 เกม</div>
+
+                        <div class="chat-input-area">
+                            <button class="icon-btn">📎</button>
+                            <input type="text" class="chat-input-field" placeholder="พิมพ์ข้อความ...">
+                            <button class="btn-send">➤</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Chat Page -->
+            <div id="shop-page" class="page-container" style="max-width: 1200px; margin: 0 auto;">
+                <div class="page-header">
+                    <h1 class="page-title">ร้านค้าแบดมินตัน</h1>
+                    <div class="search-bar">
+                        <input type="text" placeholder="ค้นหาอุปกรณ์..."
+                            style="padding: 8px 16px; border-radius: 20px; border: 1px solid #cbd5e1; outline: none; width: 300px;">
+                    </div>
+                </div>
+
+                <!-- Categories -->
+                <div class="shop-categories">
+                    <button class="category-pill active">ทั้งหมด</button>
+                    <button class="category-pill">ไม้แบด</button>
+                    <button class="category-pill">รองเท้า</button>
+                    <button class="category-pill">ชุดกีฬา</button>
+                    <button class="category-pill">อุปกรณ์เสริม</button>
+                </div>
+
+                <!-- Featured Section -->
+                <div class="section-title-row">
+                    <h3>สินค้าแนะนำ</h3>
+                    <a href="#" class="link-primary">ดูทั้งหมด</a>
+                </div>
+
+                <div class="shop-grid">
+                    <!-- Product 1 -->
+                    <div class="product-card">
+                        <div class="product-image"
+                            style="background-image: url('https://images.unsplash.com/photo-1626224583764-847890e0e99b?q=80&w=800&auto=format&fit=crop');">
+                            <span class="badge badge-danger sale-badge">ลดราคา</span>
+                        </div>
+                        <div class="product-info">
+                            <div class="product-category">ไม้แบด</div>
+                            <h4 class="product-title">Yonex Astrox 99 Pro</h4>
+                            <div class="product-rating">
+                                <span class="stars">★★★★★</span>
+                                <span class="count">(128)</span>
+                            </div>
+                            <div class="product-price-row">
+                                <div class="price">
+                                    <span class="original">฿5,800</span>
+                                    <span class="current">฿4,590</span>
+                                </div>
+                                <button class="btn btn-sm btn-primary">เพิ่ม</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 2 -->
+                    <div class="product-card">
+                        <div class="product-image"
+                            style="background-image: url('https://plus.unsplash.com/premium_photo-1676634832558-6654a134e920?q=80&w=800&auto=format&fit=crop');">
+                        </div>
+                        <div class="product-info">
+                            <div class="product-category">รองเท้า</div>
+                            <h4 class="product-title">Li-Ning Blast 2024</h4>
+                            <div class="product-rating">
+                                <span class="stars">★★★★☆</span>
+                                <span class="count">(45)</span>
+                            </div>
+                            <div class="product-price-row">
+                                <div class="price">
+                                    <span class="current">฿3,290</span>
+                                </div>
+                                <button class="btn btn-sm btn-primary">เพิ่ม</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 3 -->
+                    <div class="product-card">
+                        <div class="product-image"
+                            style="background-image: url('https://images.unsplash.com/photo-1613918108466-292b78a8ef95?q=80&w=800&auto=format&fit=crop');">
+                        </div>
+                        <div class="product-info">
+                            <div class="product-category">ชุดกีฬา</div>
+                            <h4 class="product-title">Victor Tournament Shirt</h4>
+                            <div class="product-rating">
+                                <span class="stars">★★★★★</span>
+                                <span class="count">(89)</span>
+                            </div>
+                            <div class="product-price-row">
+                                <div class="price">
+                                    <span class="current">฿1,290</span>
+                                </div>
+                                <button class="btn btn-sm btn-primary">เพิ่ม</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 4 -->
+                    <div class="product-card">
+                        <div class="product-image"
+                            style="background-image: url('https://images.unsplash.com/photo-1511065171735-86716075936d?q=80&w=800&auto=format&fit=crop');">
+                        </div>
+                        <div class="product-info">
+                            <div class="product-category">อุปกรณ์เสริม</div>
+                            <h4 class="product-title">Grip Tape (3 Pack)</h4>
+                            <div class="product-rating">
+                                <span class="stars">★★★★☆</span>
+                                <span class="count">(200+)</span>
+                            </div>
+                            <div class="product-price-row">
+                                <div class="price">
+                                    <span class="current">฿150</span>
+                                </div>
+                                <button class="btn btn-sm btn-primary">เพิ่ม</button>
                             </div>
                         </div>
                     </div>
                 </div>
+            </div>
 
-                <!-- Playing Column -->
-                <div class="board-column col-playing">
-                    <div class="column-header">Playing</div>
+
+            <!-- Leaderboard Page -->
+            <div id="leaderboard-page" class="page-container" style="max-width: 1000px; margin: 0 auto;">
+                <div class="page-header">
+                    <h1 class="page-title">Leaderboard</h1>
+                    <div class="search-bar">
+                        <input type="text" placeholder="ค้นหาผู้เล่น..."
+                            style="padding: 8px 16px; border-radius: 20px; border: 1px solid #cbd5e1; outline: none;">
+                    </div>
                 </div>
 
-                <!-- Listing Column -->
-                <div class="board-column col-listing">
-                    <div class="column-header">Listing</div>
+                <!-- Podium Section -->
+                <div class="podium-container">
+                    <!-- 2nd Place -->
+                    <div class="podium-item rank-2">
+                        <div class="podium-avatar-container">
+                            <img src="https://ui-avatars.com/api/?name=Pam+Pam&background=random&size=128"
+                                class="podium-avatar">
+                            <div class="rank-badge rank-2-badge">2</div>
+                        </div>
+                        <div class="podium-info">
+                            <div class="podium-name">Pam Pam</div>
+                            <div class="podium-stats">2,140 pts</div>
+                        </div>
+                        <div class="podium-stand"></div>
+                    </div>
+
+                    <!-- 1st Place -->
+                    <div class="podium-item rank-1">
+                        <div class="crown-icon">👑</div>
+                        <div class="podium-avatar-container">
+                            <img src="https://ui-avatars.com/api/?name=Actse&background=random&size=128"
+                                class="podium-avatar">
+                            <div class="rank-badge rank-1-badge">1</div>
+                        </div>
+                        <div class="podium-info">
+                            <div class="podium-name">Actse</div>
+                            <div class="podium-stats">2,450 pts</div>
+                        </div>
+                        <div class="podium-stand"></div>
+                    </div>
+
+                    <!-- 3rd Place -->
+                    <div class="podium-item rank-3">
+                        <div class="podium-avatar-container">
+                            <img src="https://ui-avatars.com/api/?name=Moss&background=random&size=128"
+                                class="podium-avatar">
+                            <div class="rank-badge rank-3-badge">3</div>
+                        </div>
+                        <div class="podium-info">
+                            <div class="podium-name">Moss</div>
+                            <div class="podium-stats">1,980 pts</div>
+                        </div>
+                        <div class="podium-stand"></div>
+                    </div>
                 </div>
 
-                <!-- Break Column -->
-                <div class="board-column col-break">
-                    <div class="column-header">Break</div>
+                <!-- Leaderboard Table -->
+                <div class="card">
+                    <div class="table-responsive">
+                        <table class="games-table leaderboard-table">
+                            <thead>
+                                <tr>
+                                    <th width="80">อันดับ</th>
+                                    <th>ผู้เล่น</th>
+                                    <th>อัตราชนะ</th>
+                                    <th>เกม</th>
+                                    <th>แต้ม</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><span class="rank-number">4</span></td>
+                                    <td>
+                                        <div class="player-stack" style="padding: 0;">
+                                            <img src="https://ui-avatars.com/api/?name=Por&background=random"
+                                                class="avatar" style="margin: 0; border-width: 0;">
+                                            <span style="font-weight: 600; margin-left: 12px;">Por</span>
+                                        </div>
+                                    </td>
+                                    <td><span class="text-success">65%</span></td>
+                                    <td>84</td>
+                                    <td><strong>1,850</strong></td>
+                                </tr>
+                                <tr>
+                                    <td><span class="rank-number">5</span></td>
+                                    <td>
+                                        <div class="player-stack" style="padding: 0;">
+                                            <img src="https://ui-avatars.com/api/?name=Man&background=random"
+                                                class="avatar" style="margin: 0; border-width: 0;">
+                                            <span style="font-weight: 600; margin-left: 12px;">Man</span>
+                                        </div>
+                                    </td>
+                                    <td><span class="text-success">62%</span></td>
+                                    <td>76</td>
+                                    <td><strong>1,720</strong></td>
+                                </tr>
+                                <tr>
+                                    <td><span class="rank-number">6</span></td>
+                                    <td>
+                                        <div class="player-stack" style="padding: 0;">
+                                            <img src="https://ui-avatars.com/api/?name=Jane&background=random"
+                                                class="avatar" style="margin: 0; border-width: 0;">
+                                            <span style="font-weight: 600; margin-left: 12px;">Jane</span>
+                                        </div>
+                                    </td>
+                                    <td><span class="text-warning">58%</span></td>
+                                    <td>92</td>
+                                    <td><strong>1,650</strong></td>
+                                </tr>
+                                <tr>
+                                    <td><span class="rank-number">7</span></td>
+                                    <td>
+                                        <div class="player-stack" style="padding: 0;">
+                                            <img src="https://ui-avatars.com/api/?name=Tom&background=random"
+                                                class="avatar" style="margin: 0; border-width: 0;">
+                                            <span style="font-weight: 600; margin-left: 12px;">Tom</span>
+                                        </div>
+                                    </td>
+                                    <td><span class="text-warning">55%</span></td>
+                                    <td>45</td>
+                                    <td><strong>1,420</strong></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Scoring Modal -->
+        <div id="scoring-modal" class="modal-overlay">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <div class="modal-title">บันทึกผลการแข่งขัน</div>
+                    <button class="close-btn" onclick="toggleModal(false)">×</button>
                 </div>
 
-                <!-- Finish Column -->
-                <div class="board-column col-finish">
-                    <div class="column-header">Finish</div>
+                <div class="modal-body">
+                    <div class="set-label">เซตที่ 1</div>
+
+                    <div class="match-box">
+                        <!-- Team 1 -->
+                        <div class="team-score-box team-a">
+                            <div class="team-name">ทีม A</div>
+                            <div class="score-avatars">
+                                <img src="https://ui-avatars.com/api/?name=Art&background=random" class="avatar">
+                                <img src="https://ui-avatars.com/api/?name=Pla&background=random" class="avatar">
+                            </div>
+                            <input type="number" class="score-input-large" value="14">
+                            <div class="score-slider-container">
+                                <span style="color:red; font-size:1.5rem">⊖</span>
+                                <input type="range" class="score-slider" min="0" max="30" value="14">
+                                <span style="color:green; font-size:1.5rem">⊕</span>
+                            </div>
+                        </div>
+
+                        <!-- Team 2 -->
+                        <div class="team-score-box team-b">
+                            <div class="winner-crown">👑</div>
+                            <div class="team-name">ทีม B</div>
+                            <div class="score-avatars">
+                                <img src="https://ui-avatars.com/api/?name=Wit&background=random" class="avatar">
+                                <img src="https://ui-avatars.com/api/?name=Toy&background=random" class="avatar">
+                            </div>
+                            <input type="number" class="score-input-large" value="21">
+                            <div class="score-slider-container">
+                                <span style="color:red; font-size:1.5rem">⊖</span>
+                                <input type="range" class="score-slider" min="0" max="30" value="21">
+                                <span style="color:green; font-size:1.5rem">⊕</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="set-label">เซตที่ 2</div>
+                    <div class="match-box">
+                        <!-- Team 1 -->
+                        <div class="team-score-box team-a">
+                            <div class="team-name">ทีม A</div>
+                            <div class="score-avatars">
+                                <img src="https://ui-avatars.com/api/?name=Art&background=random" class="avatar">
+                                <img src="https://ui-avatars.com/api/?name=Pla&background=random" class="avatar">
+                            </div>
+                            <input type="number" class="score-input-large" value="18">
+                            <div class="score-slider-container">
+                                <span style="color:red; font-size:1.5rem">⊖</span>
+                                <input type="range" class="score-slider" min="0" max="30" value="18">
+                                <span style="color:green; font-size:1.5rem">⊕</span>
+                            </div>
+                        </div>
+
+                        <!-- Team 2 -->
+                        <div class="team-score-box team-b">
+                            <div class="winner-crown">👑</div>
+                            <div class="team-name">ทีม B</div>
+                            <div class="score-avatars">
+                                <img src="https://ui-avatars.com/api/?name=Wit&background=random" class="avatar">
+                                <img src="https://ui-avatars.com/api/?name=Toy&background=random" class="avatar">
+                            </div>
+                            <input type="number" class="score-input-large" value="21">
+                            <div class="score-slider-container">
+                                <span style="color:red; font-size:1.5rem">⊖</span>
+                                <input type="range" class="score-slider" min="0" max="30" value="21">
+                                <span style="color:green; font-size:1.5rem">⊕</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="modal-footer">
+                        <div class="btn-group">
+                            <button class="btn btn-outline" style="border-radius:20px;">เพิ่มเซต 3</button>
+                            <button class="btn btn-outline" style="border-radius:20px; color:red; border-color:red;">ลบ
+                                Set</button>
+                        </div>
+                        <div class="btn-group">
+                            <button class="btn btn-outline" onclick="toggleModal(false)">ยกเลิก</button>
+                            <button class="btn btn-primary" onclick="toggleModal(false)">บันทึก</button>
+                        </div>
+                    </div>
                 </div>
             </div>
         </div>
-    </div>
 
-    <!-- Home Page Placeholder -->
-    <div id="home-page" class="page-container">
-        <h1>Home</h1>
-    </div>
-</div>
-
-<!-- Scoring Modal -->
-<div id="scoring-modal" class="modal-overlay">
-    <div class="modal-content">
-        <div class="modal-header">
-            <div class="modal-title">บันทึกผลการแข่งขัน</div>
-            <button class="close-btn" onclick="toggleModal(false)">×</button>
-        </div>
-
-        <div class="modal-body">
-            <div class="set-label">SET #1</div>
-
-            <div class="match-box">
-                <!-- Team 1 -->
-                <div class="team-score-box team-a">
-                    <div class="team-name">Team 1</div>
-                    <div class="score-avatars">
-                        <img src="https://ui-avatars.com/api/?name=Art&background=random" class="avatar">
-                        <img src="https://ui-avatars.com/api/?name=Pla&background=random" class="avatar">
-                    </div>
-                    <input type="number" class="score-input-large" value="14">
-                    <div class="score-slider-container">
-                        <span style="color:red; font-size:1.5rem">⊖</span>
-                        <input type="range" class="score-slider" min="0" max="30" value="14">
-                        <span style="color:green; font-size:1.5rem">⊕</span>
-                    </div>
+        <!-- Player Selection Modal -->
+        <div id="player-selection-modal" class="modal-overlay">
+            <div class="modal-content" style="max-width: 500px;">
+                <div class="modal-header">
+                    <div class="modal-title">เลือกผู้เล่น</div>
+                    <button class="close-btn" onclick="togglePlayerSelectionModal(false)">×</button>
                 </div>
-
-                <!-- Team 2 -->
-                <div class="team-score-box team-b">
-                    <div class="winner-crown">👑</div>
-                    <div class="team-name">Team 2</div>
-                    <div class="score-avatars">
-                        <img src="https://ui-avatars.com/api/?name=Wit&background=random" class="avatar">
-                        <img src="https://ui-avatars.com/api/?name=Toy&background=random" class="avatar">
+                <div class="modal-body">
+                    <div class="search-bar mb-3">
+                        <input type="text" placeholder="ค้นหาชื่อ..."
+                            style="width: 100%; padding: 10px; border-radius: 12px; border: 1px solid var(--border-color); background: var(--surface);">
                     </div>
-                    <input type="number" class="score-input-large" value="21">
-                    <div class="score-slider-container">
-                        <span style="color:red; font-size:1.5rem">⊖</span>
-                        <input type="range" class="score-slider" min="0" max="30" value="21">
-                        <span style="color:green; font-size:1.5rem">⊕</span>
+                    <div class="player-selection-list">
+                        <!-- Mock Players -->
+                        <div class="player-select-item" onclick="togglePlayerSelection(this)">
+                            <img src="https://ui-avatars.com/api/?name=Pam+Pam&background=random" class="avatar">
+                            <div class="player-name">Pam Pam</div>
+                            <div class="selection-check"></div>
+                        </div>
+                        <div class="player-select-item" onclick="togglePlayerSelection(this)">
+                            <img src="https://ui-avatars.com/api/?name=Moss&background=random" class="avatar">
+                            <div class="player-name">Moss</div>
+                            <div class="selection-check"></div>
+                        </div>
+                        <div class="player-select-item" onclick="togglePlayerSelection(this)">
+                            <img src="https://ui-avatars.com/api/?name=Por&background=random" class="avatar">
+                            <div class="player-name">Por</div>
+                            <div class="selection-check"></div>
+                        </div>
+                        <div class="player-select-item" onclick="togglePlayerSelection(this)">
+                            <img src="https://ui-avatars.com/api/?name=Man&background=random" class="avatar">
+                            <div class="player-name">Man</div>
+                            <div class="selection-check"></div>
+                        </div>
+                        <div class="player-select-item" onclick="togglePlayerSelection(this)">
+                            <img src="https://ui-avatars.com/api/?name=Jane&background=random" class="avatar">
+                            <div class="player-name">Jane</div>
+                            <div class="selection-check"></div>
+                        </div>
+                        <div class="player-select-item" onclick="togglePlayerSelection(this)">
+                            <img src="https://ui-avatars.com/api/?name=Tom&background=random" class="avatar">
+                            <div class="player-name">Tom</div>
+                            <div class="selection-check"></div>
+                        </div>
                     </div>
-                </div>
-            </div>
-
-            <div class="set-label">SET #2</div>
-            <div class="match-box">
-                <!-- Team 1 -->
-                <div class="team-score-box team-a">
-                    <div class="team-name">Team 1</div>
-                    <div class="score-avatars">
-                        <img src="https://ui-avatars.com/api/?name=Art&background=random" class="avatar">
-                        <img src="https://ui-avatars.com/api/?name=Pla&background=random" class="avatar">
+                    <div class="modal-footer" style="margin-top: 20px;">
+                        <button class="btn btn-outline" onclick="togglePlayerSelectionModal(false)">ยกเลิก</button>
+                        <button class="btn btn-primary" onclick="confirmCreateGame()">สร้างเกม (0)</button>
                     </div>
-                    <input type="number" class="score-input-large" value="18">
-                    <div class="score-slider-container">
-                        <span style="color:red; font-size:1.5rem">⊖</span>
-                        <input type="range" class="score-slider" min="0" max="30" value="18">
-                        <span style="color:green; font-size:1.5rem">⊕</span>
-                    </div>
-                </div>
-
-                <!-- Team 2 -->
-                <div class="team-score-box team-b">
-                    <div class="winner-crown">👑</div>
-                    <div class="team-name">Team 2</div>
-                    <div class="score-avatars">
-                        <img src="https://ui-avatars.com/api/?name=Wit&background=random" class="avatar">
-                        <img src="https://ui-avatars.com/api/?name=Toy&background=random" class="avatar">
-                    </div>
-                    <input type="number" class="score-input-large" value="21">
-                    <div class="score-slider-container">
-                        <span style="color:red; font-size:1.5rem">⊖</span>
-                        <input type="range" class="score-slider" min="0" max="30" value="21">
-                        <span style="color:green; font-size:1.5rem">⊕</span>
-                    </div>
-                </div>
-            </div>
-
-            <div class="modal-footer">
-                <div class="btn-group">
-                    <button class="btn btn-outline" style="border-radius:20px;">เพิ่ม Set 3</button>
-                    <button class="btn btn-outline" style="border-radius:20px; color:red; border-color:red;">ลบ
-                        Set</button>
-                </div>
-                <div class="btn-group">
-                    <button class="btn btn-outline" onclick="toggleModal(false)">Cancel</button>
-                    <button class="btn btn-primary" onclick="toggleModal(false)">Save</button>
                 </div>
             </div>
         </div>
-    </div>
-</div>
 
-<script src="script.js"></script>
+        <script src="script.js"></script>
+
+
+    </div>
+</body>
 
 </html>
