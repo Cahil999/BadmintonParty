@@ -89,20 +89,7 @@ function backToCourts() {
 
 
 function enterApp() {
-    const landing = document.getElementById('landing-page');
-    const app = document.getElementById('app-container');
-
-    // Fade out landing
-    landing.style.transition = 'opacity 0.5s ease-in-out';
-    landing.style.opacity = '0';
-
-    setTimeout(() => {
-        landing.style.display = 'none';
-        app.style.display = 'block';
-
-        // Trigger generic fade in for app if desired, but elements animate in locally
-        app.style.animation = 'fadeIn 0.5s ease-out';
-    }, 500);
+    window.location.href = 'dashboard.html';
 }
 
 function setupFAQ() {
