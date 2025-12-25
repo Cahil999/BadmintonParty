@@ -2073,6 +2073,22 @@ button:active,
     color: var(--danger);
 }
 
+.p-0 {
+    padding: 0 !important;
+}
+
+.mb-2 {
+    margin-bottom: 0.5rem !important;
+}
+
+.mb-3 {
+    margin-bottom: 0.75rem !important;
+}
+
+.mt-4 {
+    margin-top: 1.5rem !important;
+}
+
 
 /* Landing Page Styles */
 #landing-page {
